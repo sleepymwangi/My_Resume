@@ -1,0 +1,99 @@
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  color: #2c2c2c;
+  background-color: #f9f9f9;
+}
+
+/* ===== Page Header ===== */
+header {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+/* ===== Name / Section Bar ===== */
+.section-title {
+  background-color: #ecf0f1;
+  padding: 14px 24px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2c3e50;
+  border-left: 5px solid #2980b9;
+}
+
+/* ===== Profile Section ===== */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 30px 24px;
+  background-color: #ffffff;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2980b9;
+}
+
+.profile-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* ===== Summary Section ===== */
+.summary {
+  max-width: 65ch;
+  margin: 0 auto;
+  padding: 20px 24px 40px;
+  font-size: 1rem;
+  color: #444;
+}
+
+.summary p {
+  margin-bottom: 1.2em;
+}
+
+/* ===== General Section Spacing ===== */
+section {
+  margin-bottom: 10px;
+}
+
+/* ===== Links ===== */
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  .profile {
+    flex-direction: column;
+    text-align: center;
+  }
+}
